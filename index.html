@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grosellados Friends | Dulces de grosella</title>
+  <meta name="description" content="El sabor tradicional de la grosella. Dulces de grosella con toque de tequila, ron y currincho. Haz tu pedido por WhatsApp.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Cabin:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="static/css/style.css">
+</head>
+<body data-whatsapp="593980511025">
+
+  <!-- Dibujos reutilizables -->
+  <svg width="0" height="0" class="dibujos" aria-hidden="true">
+    <symbol id="ramita" viewBox="0 0 120 90">
+      <path d="M22 8C42 14 54 26 60 44M48 23C62 24 76 32 86 46M42 18C38 30 34 40 33 48" fill="none" stroke="#6b3a14" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M50 22C58 4 80 0 102 6C94 24 72 32 50 22Z" fill="#2f7a3f"/>
+      <path d="M52 21C68 17 82 12 98 8" fill="none" stroke="#1d5c2e" stroke-width="2"/>
+      <path d="M34 15C24 28 12 32 1 28C6 14 20 8 34 15Z" fill="#2f7a3f"/>
+      <path d="M32 16C22 20 13 24 4 27" fill="none" stroke="#1d5c2e" stroke-width="2"/>
+      <circle cx="32" cy="60" r="15" fill="#a8162f"/>
+      <circle cx="88" cy="59" r="15" fill="#a8162f"/>
+      <circle cx="60" cy="66" r="19" fill="#c21f3a"/>
+      <circle cx="27" cy="54" r="3.5" fill="#fff" opacity=".7"/>
+      <circle cx="83" cy="53" r="3.5" fill="#fff" opacity=".7"/>
+      <circle cx="53" cy="58" r="4.5" fill="#fff" opacity=".75"/>
+      <path d="M58 79l3-4 3 4M30 71l2-3 2 3M86 70l2-3 2 3" fill="none" stroke="#4a0a18" stroke-width="2.5" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="whatsapp" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </symbol>
+    <symbol id="flecha" viewBox="0 0 24 24">
+      <path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+  </svg>
+
+  <header class="encabezado" id="inicio">
+    <div class="marca">
+      <svg class="marca-ramita" aria-hidden="true"><use href="#ramita"/></svg>
+      <div>
+        <h1>Grosellados Friends</h1>
+        <p>El sabor tradicional de la grosella</p>
+      </div>
+    </div>
+    <nav aria-label="Principal">
+      <a href="#inicio">Inicio</a>
+      <a href="#productos">Productos</a>
+      <a href="#pedido">Pedir</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Carrusel -->
+    <section class="carrusel" aria-roledescription="carrusel" aria-label="Nuestros sabores">
+      <div class="diapositivas">
+        
+        <article class="diapositiva activa" style="--sabor: #1d5c2e"
+                 aria-label="1 de 3">
+          <div class="diapositiva-texto">
+            <h2><small>Grosellada sabor</small> Tequila</h2>
+            <p>Dulce al inicio, atrevida al final.</p>
+            <a class="boton boton-crema" href="#pedido" data-quiero="0">Lo quiero</a>
+          </div>
+          <img src="static/img/grosellada_tequila.png" width="1200" height="800"
+               alt="Envase de Grosellada sabor Tequila, 250 g" draggable="false">
+        </article>
+        
+        <article class="diapositiva" style="--sabor: #6b3a14"
+                 aria-label="2 de 3" inert>
+          <div class="diapositiva-texto">
+            <h2><small>Grosellada sabor</small> Ron</h2>
+            <p>Cálida, melosa y con aroma a caña.</p>
+            <a class="boton boton-crema" href="#pedido" data-quiero="1">Lo quiero</a>
+          </div>
+          <img src="static/img/grosellada_ron.png" width="1200" height="800"
+               alt="Envase de Grosellada sabor Ron, 250 g" draggable="false">
+        </article>
+        
+        <article class="diapositiva" style="--sabor: #6e0f24"
+                 aria-label="3 de 3" inert>
+          <div class="diapositiva-texto">
+            <h2><small>Grosellada sabor</small> Currincho</h2>
+            <p>El sabor de Manabí en cada cucharada.</p>
+            <a class="boton boton-crema" href="#pedido" data-quiero="2">Lo quiero</a>
+          </div>
+          <img src="static/img/grosellada_currincho.png" width="1200" height="800"
+               alt="Envase de Grosellada sabor Currincho, 250 g" draggable="false">
+        </article>
+        
+      </div>
+      <button class="flecha anterior" type="button" aria-label="Sabor anterior"><svg aria-hidden="true"><use href="#flecha"/></svg></button>
+      <button class="flecha siguiente" type="button" aria-label="Sabor siguiente"><svg aria-hidden="true"><use href="#flecha"/></svg></button>
+      <div class="puntos">
+        
+        <button type="button" aria-label="Ver sabor Tequila" aria-current="true"></button>
+        
+        <button type="button" aria-label="Ver sabor Ron"></button>
+        
+        <button type="button" aria-label="Ver sabor Currincho"></button>
+        
+      </div>
+    </section>
+
+    <!-- Selección de productos -->
+    <section class="seccion" id="productos">
+      <div class="titulo">
+        <svg aria-hidden="true"><use href="#ramita"/></svg>
+        <h2>Escoge tu dulce</h2>
+        <p>Toca uno, dos o los tres sabores y elige cuántos quieres.</p>
+      </div>
+
+      <div class="tarjetas">
+        
+        <article class="tarjeta" style="--sabor: #1d5c2e"
+                 data-nombre="Grosellada sabor Tequila" data-precio="3.50">
+          <span class="marca-check" aria-hidden="true">✓</span>
+          <div class="tarjeta-foto">
+            <img src="static/img/grosellada_tequila.png" width="1200" height="800" alt="">
+          </div>
+          <div class="tarjeta-cuerpo">
+            <h3>Grosellada <span class="cinta">Tequila</span></h3>
+            <p>Grosellas enteras en almíbar brillante, con un toque de tequila que despierta su acidez natural.</p>
+            <div class="tarjeta-datos">
+              <span>250 g</span>
+              <strong>$3.50</strong>
+            </div>
+            <div class="tarjeta-accion">
+              <button class="escoger" type="button" aria-pressed="false"
+                      aria-label="Escoger Grosellada sabor Tequila">Escoger</button>
+              <div class="cantidad" role="group" aria-label="Cantidad de Grosellada sabor Tequila" hidden>
+                <button type="button" class="menos" aria-label="Quitar uno">–</button>
+                <output>1</output>
+                <button type="button" class="mas" aria-label="Agregar uno">+</button>
+              </div>
+            </div>
+          </div>
+        </article>
+        
+        <article class="tarjeta" style="--sabor: #6b3a14"
+                 data-nombre="Grosellada sabor Ron" data-precio="3.50">
+          <span class="marca-check" aria-hidden="true">✓</span>
+          <div class="tarjeta-foto">
+            <img src="static/img/grosellada_ron.png" width="1200" height="800" alt="">
+          </div>
+          <div class="tarjeta-cuerpo">
+            <h3>Grosellada <span class="cinta">Ron</span></h3>
+            <p>Grosellas cocidas a fuego lento con un toque de ron, de sabor profundo y final acaramelado.</p>
+            <div class="tarjeta-datos">
+              <span>250 g</span>
+              <strong>$3.50</strong>
+            </div>
+            <div class="tarjeta-accion">
+              <button class="escoger" type="button" aria-pressed="false"
+                      aria-label="Escoger Grosellada sabor Ron">Escoger</button>
+              <div class="cantidad" role="group" aria-label="Cantidad de Grosellada sabor Ron" hidden>
+                <button type="button" class="menos" aria-label="Quitar uno">–</button>
+                <output>1</output>
+                <button type="button" class="mas" aria-label="Agregar uno">+</button>
+              </div>
+            </div>
+          </div>
+        </article>
+        
+        <article class="tarjeta" style="--sabor: #6e0f24"
+                 data-nombre="Grosellada sabor Currincho" data-precio="3.50">
+          <span class="marca-check" aria-hidden="true">✓</span>
+          <div class="tarjeta-foto">
+            <img src="static/img/grosellada_currincho.png" width="1200" height="800" alt="">
+          </div>
+          <div class="tarjeta-cuerpo">
+            <h3>Grosellada <span class="cinta">Currincho</span></h3>
+            <p>Grosellas jugosas con un toque de currincho, el licor tradicional manabita. Intensa y muy nuestra.</p>
+            <div class="tarjeta-datos">
+              <span>250 g</span>
+              <strong>$3.50</strong>
+            </div>
+            <div class="tarjeta-accion">
+              <button class="escoger" type="button" aria-pressed="false"
+                      aria-label="Escoger Grosellada sabor Currincho">Escoger</button>
+              <div class="cantidad" role="group" aria-label="Cantidad de Grosellada sabor Currincho" hidden>
+                <button type="button" class="menos" aria-label="Quitar uno">–</button>
+                <output>1</output>
+                <button type="button" class="mas" aria-label="Agregar uno">+</button>
+              </div>
+            </div>
+          </div>
+        </article>
+        
+      </div>
+
+      <!-- Resumen del pedido -->
+      <div class="resumen" id="pedido">
+        <div class="resumen-lista">
+          <h2>Tu pedido</h2>
+          <div aria-live="polite">
+            <p class="vacio">Aún no has escogido ningún dulce</p>
+            <ul class="lineas"></ul>
+            <p class="total" hidden><span>Total</span> <strong></strong></p>
+          </div>
+        </div>
+        <form class="resumen-datos">
+          <label for="cliente">Nombre <span>(opcional)</span></label>
+          <input id="cliente" type="text" autocomplete="name" maxlength="80" placeholder="Juan">
+          <label for="nota">Nota <span>(opcional)</span></label>
+          <textarea id="nota" rows="3" maxlength="300" placeholder="Entrega en Portoviejo"></textarea>
+          <button class="boton boton-whatsapp" type="submit" disabled>
+            <svg aria-hidden="true"><use href="#whatsapp"/></svg> Pedir por WhatsApp
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="pie-contenido">
+      <div>
+        <p class="pie-nombre">Grosellados Friends</p>
+        <p>Hecho artesanalmente, en pequeñas tandas y con grosellas escogidas a mano.</p>
+      </div>
+      <div>
+        <h2>Fundadores del emprendimiento</h2>
+        <ul>
+          
+          <li>Adamarys Nayeli Zurita Loor</li>
+          
+          <li>Macías Loor Emily Eugenia</li>
+          
+          <li>Helen Paolett Molina Morales</li>
+          
+          <li>Bravo Santana Maikel Ariel</li>
+          
+          <li>Vichirel Briones Jonathan Gustavo</li>
+          
+        </ul>
+      </div>
+      <div>
+        <h2>Visítanos</h2>
+        <p>Portoviejo, Manabí, Ecuador<br>Lunes a sábado, de 9:00 a 18:00</p>
+      </div>
+      <div>
+        <h2>Síguenos</h2>
+        <ul>
+          
+          <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+          
+          <li><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a></li>
+          
+          <li><a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a></li>
+          
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <a class="flotante" href="https://wa.me/593980511025" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+    <svg aria-hidden="true"><use href="#whatsapp"/></svg>
+    <span class="contador" hidden>0</span>
+  </a>
+
+  <script src="static/js/script.js"></script>
+</body>
+</html>
